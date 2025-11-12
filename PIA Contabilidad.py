@@ -1763,7 +1763,7 @@ def PresupuestoFinanciero(datos_redaccion, datos_balance):
             PagoGastosOperacion,
             CompraActivoFijo,
             ISR2015,
-            ISR2016,
+            "-",
             "",
             ""
 
